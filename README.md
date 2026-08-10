@@ -66,10 +66,6 @@ See [`example.py`](example.py) for a complete runnable demo.
 - Python 3.x
 - `mido` and a MIDI backend (`python-rtmidi` recommended)
 
-## Notes
-
-This was built as a personal project to interface a Launchpad with flight simulator controls via SimConnect, but the library itself is general-purpose — usable for any project that wants a simple grid-based interface to a Launchpad.
-
 
 ## License
 
